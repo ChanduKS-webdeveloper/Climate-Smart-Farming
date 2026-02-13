@@ -1,0 +1,29 @@
+district,zone,rainfall_zone,forecast_temperature,forecast_rainfall,forecast_humidity
+Bengaluru Urban,Central Dry,moderate,32.38,1130.55,44.28
+Mysuru,Southern Dry,moderate,32.06,772.2,40.66
+Mandya,Southern Dry,high,26.14,2178.18,50.59
+Hassan,Hill,high,30.86,2309.97,79.29
+Tumakuru,Central Dry,moderate,32.95,1185.57,57.25
+Chikkamagaluru,Hill,very_high,25.64,2520.07,48.32
+Dakshina Kannada,Coastal,very_high,24.53,3288.67,55.41
+Udupi,Coastal,very_high,25.48,2475.43,60.69
+Shivamogga,Hill,high,29.13,2234.1,58.99
+Chitradurga,Central Dry,low,30.93,679.42,47.86
+Davanagere,Central Dry,moderate,30.32,1023.96,46.88
+Haveri,Northern Dry,low,34.1,548.95,63.16
+Dharwad,Northern Transition,moderate,31.53,843.07,49.76
+Gadag,Northern Dry,low,29.28,534.21,62.8
+Uttara Kannada,Coastal,very_high,28.9,2802.53,48.02
+Belagavi,Northern Transition,moderate,32.49,963.33,57.34
+Vijayapura,Northern Dry,low,30.2,518.31,38.85
+Bagalkot,Northern Dry,low,34.44,645.57,54.13
+Ballari,North Eastern Dry,very_low,37.61,362.09,59.91
+Raichur,North Eastern Dry,very_low,35.92,530.46,49.08
+Koppal,Northern Dry,very_low,32.21,462.8,63.07
+Kalaburagi,North Eastern Dry,low,28.64,514.28,61.92
+Yadgir,North Eastern Dry,very_low,34.93,442.26,45.69
+Bidar,North Eastern Transition,moderate,31.54,1306.02,52.15
+Ramanagara,Southern Dry,moderate,28.49,911.65,58.06
+Kolar,Eastern Dry,low,32.07,506.91,49.28
+Chikkaballapura,Eastern Dry,low,28.24,698.49,50.83
+Chamarajanagar,Southern Dry,moderate,28.88,842.21,48.75
