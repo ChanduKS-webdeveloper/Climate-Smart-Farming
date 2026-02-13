@@ -1,0 +1,110 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "properties": {
+                "DISTRICT": "Mandya",
+                "TALUK": "Mandya",
+                "STATE": "Karnataka"
+            },
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            76.8,
+                            12.5
+                        ],
+                        [
+                            77.0,
+                            12.5
+                        ],
+                        [
+                            77.0,
+                            12.7
+                        ],
+                        [
+                            76.8,
+                            12.7
+                        ],
+                        [
+                            76.8,
+                            12.5
+                        ]
+                    ]
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "DISTRICT": "Bijapur",
+                "TALUK": "Bijapur",
+                "STATE": "Karnataka"
+            },
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            75.6,
+                            16.7
+                        ],
+                        [
+                            75.8,
+                            16.7
+                        ],
+                        [
+                            75.8,
+                            16.9
+                        ],
+                        [
+                            75.6,
+                            16.9
+                        ],
+                        [
+                            75.6,
+                            16.7
+                        ]
+                    ]
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "DISTRICT": "Mysore",
+                "TALUK": "Mysore",
+                "STATE": "Karnataka"
+            },
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            76.5,
+                            12.2
+                        ],
+                        [
+                            76.7,
+                            12.2
+                        ],
+                        [
+                            76.7,
+                            12.4
+                        ],
+                        [
+                            76.5,
+                            12.4
+                        ],
+                        [
+                            76.5,
+                            12.2
+                        ]
+                    ]
+                ]
+            }
+        }
+    ]
+}

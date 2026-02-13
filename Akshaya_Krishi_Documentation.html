@@ -1,0 +1,754 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Akshaya Krishi - Documentation</title>
+    <style>
+        @media print {
+            .page-break { page-break-before: always; }
+            .no-print { display: none; }
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+        
+        .container {
+            background: white;
+            padding: 40px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        
+        h1 {
+            color: #16a34a;
+            border-bottom: 3px solid #16a34a;
+            padding-bottom: 10px;
+            margin-top: 30px;
+        }
+        
+        h2 {
+            color: #059669;
+            margin-top: 25px;
+            border-left: 4px solid #16a34a;
+            padding-left: 15px;
+        }
+        
+        h3 {
+            color: #047857;
+            margin-top: 20px;
+        }
+        
+        .cover {
+            text-align: center;
+            padding: 100px 0;
+            background: linear-gradient(135deg, #16a34a 0%, #059669 100%);
+            color: white;
+            margin: -40px -40px 40px -40px;
+        }
+        
+        .cover h1 {
+            font-size: 48px;
+            border: none;
+            color: white;
+            margin: 0;
+        }
+        
+        .cover .subtitle {
+            font-size: 24px;
+            margin: 20px 0;
+            opacity: 0.9;
+        }
+        
+        .cover .kannada {
+            font-size: 36px;
+            margin: 10px 0;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        
+        th {
+            background: #16a34a;
+            color: white;
+            padding: 12px;
+            text-align: left;
+        }
+        
+        td {
+            padding: 10px;
+            border: 1px solid #ddd;
+        }
+        
+        tr:nth-child(even) {
+            background: #f9f9f9;
+        }
+        
+        code {
+            background: #f4f4f4;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-family: 'Courier New', monospace;
+            font-size: 14px;
+        }
+        
+        pre {
+            background: #1e293b;
+            color: #e2e8f0;
+            padding: 15px;
+            border-radius: 5px;
+            overflow-x: auto;
+            font-size: 13px;
+        }
+        
+        .info-box {
+            background: #e0f2fe;
+            border-left: 4px solid #0ea5e9;
+            padding: 15px;
+            margin: 15px 0;
+        }
+        
+        .warning-box {
+            background: #fef3c7;
+            border-left: 4px solid #f59e0b;
+            padding: 15px;
+            margin: 15px 0;
+        }
+        
+        .success-box {
+            background: #d1fae5;
+            border-left: 4px solid #10b981;
+            padding: 15px;
+            margin: 15px 0;
+        }
+        
+        ul, ol {
+            margin: 10px 0;
+            padding-left: 30px;
+        }
+        
+        li {
+            margin: 8px 0;
+        }
+        
+        .toc {
+            background: #f9fafb;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+        
+        .toc a {
+            color: #16a34a;
+            text-decoration: none;
+        }
+        
+        .toc a:hover {
+            text-decoration: underline;
+        }
+        
+        .print-button {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background: #16a34a;
+            color: white;
+            padding: 12px 24px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+        
+        .print-button:hover {
+            background: #059669;
+        }
+        
+        .footer {
+            text-align: center;
+            margin-top: 50px;
+            padding-top: 20px;
+            border-top: 2px solid #e5e7eb;
+            color: #6b7280;
+        }
+    </style>
+</head>
+<body>
+    <button class="print-button no-print" onclick="window.print()">🖨️ Print to PDF</button>
+    
+    <div class="container">
+        <!-- Cover Page -->
+        <div class="cover">
+            <h1>Akshaya Krishi</h1>
+            <div class="kannada">ಅಕ್ಷಯ ಕೃಷಿ</div>
+            <div class="subtitle">Climate & Food Security Platform</div>
+            <div class="subtitle">Comprehensive Technical Documentation</div>
+            <p style="margin-top: 40px;">Version 1.0.0 | January 18, 2026</p>
+        </div>
+        
+        <!-- Table of Contents -->
+        <div class="toc">
+            <h2>📑 Table of Contents</h2>
+            <ol>
+                <li><a href="#overview">Project Overview</a></li>
+                <li><a href="#architecture">System Architecture</a></li>
+                <li><a href="#features">Features & Modules</a></li>
+                <li><a href="#tech-stack">Technology Stack</a></li>
+                <li><a href="#installation">Installation & Setup</a></li>
+                <li><a href="#authentication">User Roles & Authentication</a></li>
+                <li><a href="#api">API Reference</a></li>
+                <li><a href="#database">Database Schema</a></li>
+                <li><a href="#configuration">Configuration</a></li>
+                <li><a href="#deployment">Deployment Guide</a></li>
+            </ol>
+        </div>
+        
+        <div class="page-break"></div>
+        
+        <!-- 1. Project Overview -->
+        <h1 id="overview">1. Project Overview</h1>
+        
+        <div class="success-box">
+            <strong>Mission:</strong> To provide accessible, data-driven agricultural insights that enable farmers to make informed decisions and adapt to climate change while supporting researchers in conducting impactful climate studies for food security.
+        </div>
+        
+        <h2>What is Akshaya Krishi?</h2>
+        <p>Akshaya Krishi is a comprehensive web-based platform designed to empower Karnataka's farmers and agricultural researchers with data-driven insights for climate-resilient farming practices. The platform integrates machine learning, real-time climate data, and satellite imagery to provide personalized crop advisories, yield predictions, and climate adaptation strategies.</p>
+        
+        <h2>Key Objectives</h2>
+        <ul>
+            <li><strong>Farmer Empowerment:</strong> Provide personalized crop advisories, yield predictions, and climate adaptation strategies</li>
+            <li><strong>Research Support:</strong> Enable advanced climate analytics, NDVI analysis, and composite risk assessments</li>
+            <li><strong>Data-Driven Decisions:</strong> Leverage machine learning and real-time data for actionable insights</li>
+            <li><strong>Accessibility:</strong> Multi-role access with simple, elegant UI in English and Kannada</li>
+        </ul>
+        
+        <h2>Target Users</h2>
+        <table>
+            <tr>
+                <th>User Type</th>
+                <th>Description</th>
+                <th>Key Features</th>
+            </tr>
+            <tr>
+                <td><strong>Farmers</strong></td>
+                <td>Karnataka farmers seeking crop guidance</td>
+                <td>Crop advisory, yield prediction, irrigation planning</td>
+            </tr>
+            <tr>
+                <td><strong>Researchers</strong></td>
+                <td>Agricultural scientists conducting climate studies</td>
+                <td>Climate analytics, NDVI analysis, risk assessment</td>
+            </tr>
+            <tr>
+                <td><strong>Guests</strong></td>
+                <td>Public users exploring agricultural data</td>
+                <td>Read-only access to public visualizations</td>
+            </tr>
+        </table>
+        
+        <div class="page-break"></div>
+        
+        <!-- 2. System Architecture -->
+        <h1 id="architecture">2. System Architecture</h1>
+        
+        <h2>Three-Tier Architecture</h2>
+        
+        <div class="info-box">
+            <strong>Architecture Pattern:</strong> Modern three-tier architecture with separate frontend, dual backend services, and data layer components.
+        </div>
+        
+        <h3>Frontend Layer (Port 3000)</h3>
+        <ul>
+            <li><strong>Framework:</strong> React 18.2.0 with React Router v7</li>
+            <li><strong>Styling:</strong> Bootstrap 5.3.3 + Custom CSS</li>
+            <li><strong>State Management:</strong> React Context API (AuthContext, LocationContext)</li>
+            <li><strong>Charts:</strong> Recharts, Plotly.js</li>
+            <li><strong>Maps:</strong> Leaflet, React-Leaflet</li>
+        </ul>
+        
+        <h3>Application Layer (Dual Backends)</h3>
+        
+        <h4>Flask Backend (Port 5000)</h4>
+        <ul>
+            <li>ML predictions using Random Forest</li>
+            <li>Farmer authentication</li>
+            <li>Climate-resilient crop advisory</li>
+            <li>NDVI analysis</li>
+            <li>Risk assessment</li>
+            <li>PDF report generation</li>
+        </ul>
+        
+        <h4>Node.js Backend (Port 4000)</h4>
+        <ul>
+            <li>Researcher authentication (bcrypt)</li>
+            <li>Climate data aggregation</li>
+            <li>GDD (Growing Degree Days) calculations</li>
+            <li>NDVI time-series data</li>
+        </ul>
+        
+        <h3>Data Layer</h3>
+        <ul>
+            <li><strong>SQLite Databases:</strong> farmer_app.db, users.db, climate.db</li>
+            <li><strong>ML Models:</strong> yield_prediction_model.pkl (Random Forest)</li>
+            <li><strong>Encoders:</strong> Label encoders for categorical variables</li>
+        </ul>
+        
+        <div class="page-break"></div>
+        
+        <!-- 3. Features & Modules -->
+        <h1 id="features">3. Features & Modules</h1>
+        
+        <h2>Farmer Dashboard Modules</h2>
+        
+        <table>
+            <tr>
+                <th>Module</th>
+                <th>Description</th>
+                <th>Key Features</th>
+            </tr>
+            <tr>
+                <td><strong>Crop Advisory</strong></td>
+                <td>Climate-resilient crop recommendations</td>
+                <td>District-based advice, government schemes, seasonal planning</td>
+            </tr>
+            <tr>
+                <td><strong>Yield Prediction</strong></td>
+                <td>ML-powered yield forecasting</td>
+                <td>5 major crops, historical trends, risk indicators</td>
+            </tr>
+            <tr>
+                <td><strong>Water & Irrigation</strong></td>
+                <td>Irrigation planning and management</td>
+                <td>Scheduling, soil moisture, dam levels, conservation tips</td>
+            </tr>
+            <tr>
+                <td><strong>Sustainability</strong></td>
+                <td>Climate adaptation strategies</td>
+                <td>Heat stress, drought mitigation, sustainable practices</td>
+            </tr>
+            <tr>
+                <td><strong>AgroEye</strong></td>
+                <td>Satellite-based crop monitoring</td>
+                <td>NDVI visualization, phenology tracking, district maps</td>
+            </tr>
+        </table>
+        
+        <h2>Researcher Dashboard Modules</h2>
+        
+        <table>
+            <tr>
+                <th>Module</th>
+                <th>Description</th>
+                <th>Key Features</th>
+            </tr>
+            <tr>
+                <td><strong>Climate Analytics</strong></td>
+                <td>Multi-variant climate simulation</td>
+                <td>Crop modeling, phenological risk, economic projections</td>
+            </tr>
+            <tr>
+                <td><strong>Climate Visualizations</strong></td>
+                <td>Comprehensive climate data analysis</td>
+                <td>Temperature, rainfall, humidity charts and correlations</td>
+            </tr>
+            <tr>
+                <td><strong>Multi-Year NDVI</strong></td>
+                <td>Long-term vegetation monitoring</td>
+                <td>5-10 year trends, drought detection, yield correlation</td>
+            </tr>
+            <tr>
+                <td><strong>Composite Risk</strong></td>
+                <td>Multi-factor risk assessment</td>
+                <td>District prioritization, crop vulnerability, mitigation</td>
+            </tr>
+        </table>
+        
+        <div class="page-break"></div>
+        
+        <!-- 4. Technology Stack -->
+        <h1 id="tech-stack">4. Technology Stack</h1>
+        
+        <h2>Frontend Technologies</h2>
+        <table>
+            <tr>
+                <th>Component</th>
+                <th>Technology</th>
+                <th>Version</th>
+            </tr>
+            <tr><td>Framework</td><td>React</td><td>18.2.0</td></tr>
+            <tr><td>UI Library</td><td>Bootstrap</td><td>5.3.3</td></tr>
+            <tr><td>Routing</td><td>React Router</td><td>7.9.6</td></tr>
+            <tr><td>Charts</td><td>Recharts</td><td>2.10.3</td></tr>
+            <tr><td>Charts (Advanced)</td><td>Plotly.js</td><td>2.35.3</td></tr>
+            <tr><td>Maps</td><td>Leaflet</td><td>1.9.4</td></tr>
+            <tr><td>Icons</td><td>Lucide React</td><td>0.294.0</td></tr>
+            <tr><td>HTTP Client</td><td>Axios</td><td>1.6.2</td></tr>
+        </table>
+        
+        <h2>Backend Technologies</h2>
+        <table>
+            <tr>
+                <th>Component</th>
+                <th>Technology</th>
+                <th>Version</th>
+            </tr>
+            <tr><td>Flask Framework</td><td>Flask</td><td>3.0.0</td></tr>
+            <tr><td>Node.js Framework</td><td>Express</td><td>4.19.0</td></tr>
+            <tr><td>Database</td><td>SQLite</td><td>3.x</td></tr>
+            <tr><td>ML Framework</td><td>scikit-learn</td><td>1.3.2</td></tr>
+            <tr><td>Data Processing</td><td>Pandas</td><td>2.1.4</td></tr>
+            <tr><td>Numerical Computing</td><td>NumPy</td><td>1.26.2</td></tr>
+            <tr><td>PDF Generation</td><td>ReportLab</td><td>4.0.9</td></tr>
+            <tr><td>Password Hashing</td><td>bcrypt</td><td>5.1.1</td></tr>
+        </table>
+        
+        <div class="page-break"></div>
+        
+        <!-- 5. Installation & Setup -->
+        <h1 id="installation">5. Installation & Setup</h1>
+        
+        <h2>Prerequisites</h2>
+        <ul>
+            <li>Node.js 16 or higher</li>
+            <li>Python 3.8 or higher</li>
+            <li>npm 7 or higher</li>
+            <li>Git for version control</li>
+        </ul>
+        
+        <h2>Step 1: Backend Setup (Flask)</h2>
+        <pre>
+cd backend
+
+# Create virtual environment
+python -m venv venv
+
+# Activate virtual environment (Windows)
+.\venv\Scripts\Activate.ps1
+
+# Install dependencies
+pip install -r requirements.txt
+
+# Initialize databases
+python init_accounts.py
+
+# Start Flask server
+flask run --port=5000
+        </pre>
+        
+        <h2>Step 2: Node.js Backend Setup</h2>
+        <pre>
+cd node-backend
+
+# Install dependencies
+npm install
+
+# Start Node.js server
+npm start
+        </pre>
+        
+        <h2>Step 3: Frontend Setup</h2>
+        <pre>
+cd frontend
+
+# Install dependencies
+npm install
+
+# Start React development server
+npm start
+        </pre>
+        
+        <div class="success-box">
+            <strong>✅ Verification:</strong> After setup, verify all services are running:
+            <ul>
+                <li>Frontend: <a href="http://localhost:3000">http://localhost:3000</a></li>
+                <li>Flask Backend: <a href="http://localhost:5000/api/health">http://localhost:5000/api/health</a></li>
+                <li>Node.js Backend: <a href="http://localhost:4000">http://localhost:4000</a></li>
+            </ul>
+        </div>
+        
+        <div class="page-break"></div>
+        
+        <!-- 6. Authentication -->
+        <h1 id="authentication">6. User Roles & Authentication</h1>
+        
+        <h2>Authentication Methods</h2>
+        <table>
+            <tr>
+                <th>Role</th>
+                <th>Authentication Method</th>
+                <th>Backend</th>
+                <th>Database</th>
+            </tr>
+            <tr>
+                <td><strong>Farmer</strong></td>
+                <td>Name + Aadhaar Last 4 + Emoji Pattern</td>
+                <td>Flask (Port 5000)</td>
+                <td>farmer_app.db</td>
+            </tr>
+            <tr>
+                <td><strong>Researcher</strong></td>
+                <td>Email + Password</td>
+                <td>Node.js (Port 4000)</td>
+                <td>climate.db</td>
+            </tr>
+            <tr>
+                <td><strong>Guest</strong></td>
+                <td>No authentication required</td>
+                <td>N/A</td>
+                <td>N/A</td>
+            </tr>
+        </table>
+        
+        <h2>Security Features</h2>
+        <ul>
+            <li>Password hashing using bcrypt (researchers) and Werkzeug (farmers)</li>
+            <li>Emoji pattern authentication for farmers (4-emoji sequence)</li>
+            <li>localStorage-based session persistence</li>
+            <li>CORS configuration for cross-origin requests</li>
+            <li>Protected routes with role-based access control</li>
+        </ul>
+        
+        <h2>Farmer Registration Requirements</h2>
+        <ul>
+            <li>Full Name</li>
+            <li>Aadhaar Last 4 Digits (numeric, 4 digits)</li>
+            <li>District (31 Karnataka districts)</li>
+            <li>Taluk (dynamic based on district)</li>
+            <li>Primary Crop (8 options)</li>
+            <li>Farm Size (in acres)</li>
+            <li>Emoji Pattern (4 emojis, entered twice for confirmation)</li>
+        </ul>
+        
+        <h2>Researcher Registration Requirements</h2>
+        <ul>
+            <li>Full Name</li>
+            <li>Email (academic/institutional)</li>
+            <li>Institution</li>
+            <li>Designation (Professor, PhD Scholar, Scientist, etc.)</li>
+            <li>Password (8+ chars, uppercase, lowercase, number)</li>
+            <li>Confirm Password</li>
+            <li>Research Area (6 options)</li>
+            <li>ORCID (optional)</li>
+        </ul>
+        
+        <div class="page-break"></div>
+        
+        <!-- 7. API Reference -->
+        <h1 id="api">7. API Reference</h1>
+        
+        <h2>Flask Backend API (Port 5000)</h2>
+        <table>
+            <tr>
+                <th>Endpoint</th>
+                <th>Method</th>
+                <th>Description</th>
+            </tr>
+            <tr><td>/api/health</td><td>GET</td><td>Health check endpoint</td></tr>
+            <tr><td>/api/districts</td><td>GET</td><td>List all Karnataka districts</td></tr>
+            <tr><td>/api/crops</td><td>GET</td><td>List all supported crops</td></tr>
+            <tr><td>/api/predict</td><td>POST</td><td>Predict crop yield for district/crop</td></tr>
+            <tr><td>/api/predict-all/&lt;district&gt;</td><td>GET</td><td>Predict all crops for a district</td></tr>
+            <tr><td>/api/recommendations/&lt;district&gt;</td><td>GET</td><td>Get crop recommendations</td></tr>
+            <tr><td>/api/climate-forecast/&lt;district&gt;</td><td>GET</td><td>Get climate forecast data</td></tr>
+            <tr><td>/api/historical/&lt;district&gt;</td><td>GET</td><td>Get historical yield data</td></tr>
+            <tr><td>/api/ndvi/analyze</td><td>POST</td><td>Perform NDVI analysis</td></tr>
+            <tr><td>/api/risk/composite</td><td>POST</td><td>Calculate composite risk index</td></tr>
+        </table>
+        
+        <h2>Node.js Backend API (Port 4000)</h2>
+        <table>
+            <tr>
+                <th>Endpoint</th>
+                <th>Method</th>
+                <th>Description</th>
+            </tr>
+            <tr><td>/auth/researcher/signup</td><td>POST</td><td>Register new researcher</td></tr>
+            <tr><td>/auth/researcher/login</td><td>POST</td><td>Login researcher</td></tr>
+            <tr><td>/auth/farmer/signup</td><td>POST</td><td>Register new farmer</td></tr>
+            <tr><td>/auth/farmer/login</td><td>POST</td><td>Login farmer</td></tr>
+            <tr><td>/climate/data</td><td>GET</td><td>Get climate time-series data</td></tr>
+            <tr><td>/gdd/calculate</td><td>POST</td><td>Calculate Growing Degree Days</td></tr>
+            <tr><td>/ndvi/data</td><td>GET</td><td>Get NDVI time-series data</td></tr>
+        </table>
+        
+        <h2>Example API Request</h2>
+        <pre>
+POST /api/predict
+Content-Type: application/json
+
+{
+  "district": "Bengaluru Urban",
+  "crop": "Paddy",
+  "year": 2025
+}
+
+Response:
+{
+  "predicted_yield": 4500,
+  "status": "Stable",
+  "change_percent": 5.2,
+  "insights": "Favorable conditions expected..."
+}
+        </pre>
+        
+        <div class="page-break"></div>
+        
+        <!-- 8. Database Schema -->
+        <h1 id="database">8. Database Schema</h1>
+        
+        <h2>Farmers Table (farmer_app.db)</h2>
+        <pre>
+CREATE TABLE farmers (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    name TEXT NOT NULL,
+    aadhaar_last4 TEXT NOT NULL,
+    district TEXT NOT NULL,
+    taluk TEXT,
+    primary_crop TEXT,
+    farm_size REAL,
+    emoji_pattern TEXT NOT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+        </pre>
+        
+        <h2>Researchers Table (climate.db)</h2>
+        <pre>
+CREATE TABLE researchers (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    name TEXT NOT NULL,
+    email TEXT UNIQUE NOT NULL,
+    password_hash TEXT NOT NULL,
+    institution TEXT,
+    designation TEXT,
+    research_area TEXT,
+    orcid TEXT,
+    mobile TEXT,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+        </pre>
+        
+        <h2>Climate Data Table (climate.db)</h2>
+        <pre>
+CREATE TABLE climate_data (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    district TEXT NOT NULL,
+    date DATE NOT NULL,
+    temperature REAL,
+    rainfall REAL,
+    humidity REAL,
+    wind_speed REAL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+        </pre>
+        
+        <div class="page-break"></div>
+        
+        <!-- 9. Configuration -->
+        <h1 id="configuration">9. Configuration</h1>
+        
+        <h2>Environment Variables</h2>
+        
+        <h3>Frontend (.env)</h3>
+        <pre>
+REACT_APP_API_BASE_URL=http://localhost:5000/api
+REACT_APP_NODE_API_BASE_URL=http://localhost:4000
+        </pre>
+        
+        <h3>Flask Backend</h3>
+        <pre>
+FLASK_APP=app.py
+FLASK_ENV=development
+SECRET_KEY=dev-secret-change-me
+DATABASE_URL=sqlite:///farmer_app.db
+        </pre>
+        
+        <h3>Node.js Backend (.env)</h3>
+        <pre>
+PORT=4000
+NODE_ENV=development
+DATABASE_PATH=./db/climate.db
+        </pre>
+        
+        <div class="warning-box">
+            <strong>⚠️ Security Warning:</strong> Change all secret keys and passwords before deploying to production!
+        </div>
+        
+        <div class="page-break"></div>
+        
+        <!-- 10. Deployment -->
+        <h1 id="deployment">10. Deployment Guide</h1>
+        
+        <h2>Production Build Commands</h2>
+        
+        <h3>Frontend</h3>
+        <pre>
+cd frontend
+npm run build
+# Output: build/ directory
+        </pre>
+        
+        <h3>Flask Backend</h3>
+        <pre>
+cd backend
+pip install gunicorn
+gunicorn -w 4 -b 0.0.0.0:5000 app:app
+        </pre>
+        
+        <h3>Node.js Backend</h3>
+        <pre>
+cd node-backend
+npm install pm2 -g
+pm2 start server.js --name climate-backend
+        </pre>
+        
+        <h2>Deployment Checklist</h2>
+        <ul>
+            <li>☐ Update environment variables for production</li>
+            <li>☐ Change all secret keys and passwords</li>
+            <li>☐ Configure CORS for production domain</li>
+            <li>☐ Set up SSL certificates (HTTPS)</li>
+            <li>☐ Configure database backups</li>
+            <li>☐ Enable error logging and monitoring</li>
+            <li>☐ Optimize assets (minify, compress)</li>
+            <li>☐ Set up CDN for static files</li>
+            <li>☐ Configure CI/CD pipeline</li>
+            <li>☐ Perform security audit</li>
+        </ul>
+        
+        <div class="success-box">
+            <strong>Recommended Platforms:</strong>
+            <ul>
+                <li><strong>Frontend:</strong> Vercel, Netlify, or AWS S3 + CloudFront</li>
+                <li><strong>Backend:</strong> Heroku, Railway, or AWS EC2</li>
+                <li><strong>Database:</strong> PostgreSQL for production (instead of SQLite)</li>
+            </ul>
+        </div>
+        
+        <!-- Footer -->
+        <div class="footer">
+            <h3>Akshaya Krishi - Climate & Food Security Platform</h3>
+            <p>Made with 🌾 for sustainable agriculture and food security in Karnataka</p>
+            <p><strong>Support:</strong> support@akshayakrishi.org</p>
+            <p>Documentation Version 1.0.0 | Generated on January 18, 2026</p>
+            <p style="margin-top: 20px; font-size: 12px;">
+                <strong>Technologies:</strong> React, Flask, Node.js, SQLite, Machine Learning<br>
+                <strong>Data Sources:</strong> Synthetic data based on Karnataka agricultural patterns<br>
+                <strong>Government Schemes:</strong> NICRA, NMSA, PMFBY, Soil Health Card
+            </p>
+        </div>
+    </div>
+</body>
+</html>
+    
